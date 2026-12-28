@@ -28,9 +28,7 @@ services:
       - key: AUTH_SECRET_KEY
         generateValue: true
       - key: DATABASE_URL
-        fromDatabase:
-          name: tis-postgres-staging
-          property: connectionString
+        sync: false
       - key: POSTGRES_PASSWORD
         sync: false
       - key: CORS_ORIGINS
@@ -39,9 +37,3 @@ services:
         sync: false
       - key: REDIS_URL
         sync: false
-
-databases:
-  - name: tis-postgres-staging
-    plan: free
-    databaseName: trading_intelligence_staging
-    user: tis_staging_user
