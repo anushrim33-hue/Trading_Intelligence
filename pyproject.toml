@@ -1,0 +1,11 @@
+[project]
+name = "trading-intelligence-system"
+version = "0.1.0"
+description = "Research-grade dual-track Trading Intelligence System for Indian equities."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["backend"]
+addopts = "-v --tb=short"

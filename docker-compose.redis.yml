@@ -1,0 +1,20 @@
+# Local / Staging Redis service for shared rate limiting (bound to loopback only)
+# Provide REDIS_PASSWORD via .env or environment variables.
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: tis-redis
+    restart: unless-stopped
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?REDIS_PASSWORD must be set}", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+    volumes:
+      - tis_redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  tis_redis_data:

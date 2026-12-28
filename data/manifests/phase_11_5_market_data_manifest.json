@@ -1,0 +1,43 @@
+{
+  "manifest_id": "phase_11_5_market_data_and_universe_readiness",
+  "generated_date": "2026-12-28",
+  "universe_evidence_archive": {
+    "years_covered": "2017-2026",
+    "total_raw_files": 180,
+    "total_events": 1125,
+    "events_by_year": {
+      "2017": 124,
+      "2018": 130,
+      "2019": 130,
+      "2020": 104,
+      "2021": 100,
+      "2022": 124,
+      "2023": 77,
+      "2024": 124,
+      "2025": 96,
+      "2026": 116
+    },
+    "review_status_counts": {
+      "PENDING_REVIEW": 1125
+    },
+    "human_approved_count": 0,
+    "registry_accepted_count": 0,
+    "anchor_snapshot_status": "BLOCKED_NO_FREE_HISTORICAL_ARCHIVE"
+  },
+  "daily_ohlcv_pilot": {
+    "manifest_path": "data/manifests/pilot_20_sessions_manifest.json",
+    "date_range_start": "2026-11-27",
+    "date_range_end": "2026-12-24",
+    "nse_sessions": 20,
+    "tri_sessions": 20,
+    "total_eq_rows": 56009,
+    "full_10_year_ohlcv_available": false,
+    "full_10_year_tri_available": false
+  },
+  "corporate_actions": {
+    "schema_status": "PARTIAL_V1_0_0_PROPOSED_V1_1_0",
+    "tatacoffee_open_defect": "NSE/CML/60172 (MEDIUM)",
+    "full_10_year_adjustments_available": false
+  },
+  "training_readiness_verdict": "BLOCKED_ON_EXTERNAL_EVIDENCE_AND_HUMAN_REVIEW"
+}

@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "trading_date": "2017-01-03",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "path": "data\\raw\\nse\\daily_bhavcopy\\2017\\cm03JAN2017bhav.csv.zip",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm03JAN2017bhav.csv.zip",
+      "sha256": "5d96497723ce652976b5202026427e7742fe5086c7efee883ee76dd5a73c956c",
+      "byte_size": 62283,
+      "inner_filename": "cm03JAN2017bhav.csv",
+      "format": "LEGACY_13COL",
+      "clean_rows": 1700,
+      "quarantined_rows": 0,
+      "downloaded_at_utc": "2026-12-28T08:09:37Z"
+    },
+    {
+      "trading_date": "2017-01-04",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "path": "data\\raw\\nse\\daily_bhavcopy\\2017\\cm04JAN2017bhav.csv.zip",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm04JAN2017bhav.csv.zip",
+      "sha256": "424612344b240079234a4ba24a65fd82b177031558470966bef1f3120d6ff8a8",
+      "byte_size": 61904,
+      "inner_filename": "cm04JAN2017bhav.csv",
+      "format": "LEGACY_13COL",
+      "clean_rows": 1684,
+      "quarantined_rows": 0,
+      "downloaded_at_utc": "2026-12-28T08:09:38Z"
+    },
+    {
+      "trading_date": "2017-01-05",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "path": "data\\raw\\nse\\daily_bhavcopy\\2017\\cm05JAN2017bhav.csv.zip",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm05JAN2017bhav.csv.zip",
+      "sha256": "e433ed3e0344f9e149126132f0a282ab038d735ec7426e7b39e6e18154143636",
+      "byte_size": 62335,
+      "inner_filename": "cm05JAN2017bhav.csv",
+      "format": "LEGACY_13COL",
+      "clean_rows": 1703,
+      "quarantined_rows": 0,
+      "downloaded_at_utc": "2026-12-28T08:09:39Z"
+    },
+    {
+      "trading_date": "2017-01-06",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "path": "data\\raw\\nse\\daily_bhavcopy\\2017\\cm06JAN2017bhav.csv.zip",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm06JAN2017bhav.csv.zip",
+      "sha256": "bdedec2c1372618c8808b32a831ec63fae6996ebdab3ee5e98e8267b4e491e30",
+      "byte_size": 62037,
+      "inner_filename": "cm06JAN2017bhav.csv",
+      "format": "LEGACY_13COL",
+      "clean_rows": 1689,
+      "quarantined_rows": 0,
+      "downloaded_at_utc": "2026-12-28T08:09:39Z"
+    },
+    {
+      "trading_date": "2017-01-09",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "path": "data\\raw\\nse\\daily_bhavcopy\\2017\\cm09JAN2017bhav.csv.zip",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm09JAN2017bhav.csv.zip",
+      "sha256": "f818bf93e1beaa09f049ec3c968d8f73bd0bfc08134aa2ccb8d09085619ca016",
+      "byte_size": 62447,
+      "inner_filename": "cm09JAN2017bhav.csv",
+      "format": "LEGACY_13COL",
+      "clean_rows": 1715,
+      "quarantined_rows": 0,
+      "downloaded_at_utc": "2026-12-28T08:09:40Z"
+    }
+  ]
+}

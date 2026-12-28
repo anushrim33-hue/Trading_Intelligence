@@ -1,0 +1,11 @@
+# Track B — Intraday Intelligence (Phase 0 template; not active yet)
+track: intraday
+universe: NIFTY_100_200_LIQUID
+data_frequency:
+  bars: ["1m", "5m"]
+target:
+  horizons_minutes: [15, 30, 60]
+architecture: event_driven
+execution_mode: simulation_only
+live_trading: false
+broker_adapter: none

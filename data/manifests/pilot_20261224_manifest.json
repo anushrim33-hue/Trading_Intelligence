@@ -1,0 +1,41 @@
+{
+  "manifest_id": "phase_11_1_pilot_20261224",
+  "scope": "one_day_ingestion_pilot_only",
+  "dataset_status": "PILOT_SAMPLE_VALIDATED_NOT_FULL_VERIFIED",
+  "registered_at_utc": "2026-12-28T04:20:30Z",
+  "files": [
+    {
+      "dataset": "nse_daily_equity_bhavcopy",
+      "path": "data/raw/NSE.zip",
+      "archive_member": "BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv",
+      "format": "zip_csv",
+      "size_bytes": 208338,
+      "sha256": "cb5b55f2e820c7fe443af3c3f79848646e390c0313200d2c43e648cb04d8ee52",
+      "trading_date": "2026-12-24",
+      "total_rows": 3747,
+      "eq_series_rows": 2814,
+      "missing_required_values": 0,
+      "duplicate_keys": 0,
+      "invalid_ohlc": 0,
+      "source_type": "manual_download_nse_all_reports",
+      "original_preserved_unmodified": true
+    },
+    {
+      "dataset": "nifty_500_tri",
+      "path": "data/raw/Nifty 500 TRI.csv",
+      "format": "csv",
+      "size_bytes": 114,
+      "sha256": "a00a59788ff0cc494305e2be82e5412053bbd108b179da189a4a3fc15902e05b",
+      "trading_date": "2026-12-24",
+      "raw_date_string": "24 Dec 2026",
+      "index_name": "NIFTY 500",
+      "total_returns_index": 38102.76,
+      "net_total_return_index": 34970.34,
+      "total_rows": 1,
+      "missing_required_values": 0,
+      "duplicate_dates": 0,
+      "source_type": "manual_download_nifty_indices",
+      "original_preserved_unmodified": true
+    }
+  ]
+}

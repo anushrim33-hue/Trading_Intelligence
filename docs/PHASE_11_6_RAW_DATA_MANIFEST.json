@@ -1,0 +1,227 @@
+{
+  "manifest_id": "phase_11_6_raw_data_manifest",
+  "generated_at_utc": "2026-12-28T07:58:18Z",
+  "budget_inr": 0,
+  "track": "A_POSITIONAL",
+  "target_window": "2017-01-01 to 2026-12-24",
+  "nifty_500_tri_2017_2026": {
+    "status": "VERIFIED_COMPLETE_10_YEAR_SERIES",
+    "source_portal": "https://www.niftyindices.com/reports/historical-data",
+    "report_type": "Total Returns Index Values (NOT Price Index)",
+    "file_count": 10,
+    "total_observations": 2474,
+    "unique_trading_dates": 2474,
+    "first_trading_date": "2017-01-02",
+    "last_trading_date": "2026-12-24",
+    "first_tri_value": 10123.35,
+    "last_tri_value": 38102.76,
+    "duplicate_dates_count": 0,
+    "invalid_values_count": 0,
+    "null_ntr_count": 0,
+    "pilot_overlap_sessions_checked": 20,
+    "pilot_overlap_mismatches": 0,
+    "files": [
+      {
+        "filename": "NIFTY_500_Historical_TR_01012017to31122017.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012017to31122017.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 248,
+        "first_trading_date": "2017-01-02",
+        "last_trading_date": "2017-12-29",
+        "byte_size": 12192,
+        "sha256": "1df3ee65dd4826b8dc20d63e81a6a12bd242bf3ecfcb8b663490d27efb2d9c80"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012018to31122018.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012018to31122018.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 246,
+        "first_trading_date": "2018-01-01",
+        "last_trading_date": "2018-12-31",
+        "byte_size": 12076,
+        "sha256": "661850d744ac99728a58ad73ab0f06e6809625457c014e321ecdfa60bc04c6f2"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012019to31122019.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012019to31122019.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 245,
+        "first_trading_date": "2019-01-01",
+        "last_trading_date": "2019-12-31",
+        "byte_size": 12039,
+        "sha256": "b00f6c67e7b0414f10b041cf266c2341754f09086a8784fc488bddc38fe35d73"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012020to31122020.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012020to31122020.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 252,
+        "first_trading_date": "2020-01-01",
+        "last_trading_date": "2020-12-31",
+        "byte_size": 12379,
+        "sha256": "728472a419fb252e621307290ca0ef525e8eba4d9eb8c4a76e1a2fa1851284b8"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012021to31122021.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012021to31122021.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 248,
+        "first_trading_date": "2021-01-01",
+        "last_trading_date": "2021-12-31",
+        "byte_size": 12182,
+        "sha256": "b1cadace4863defd2ad48e9fbfd7085885a0954bfe4db9a9268f72006d5bbf57"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012022to31122022.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012022to31122022.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 248,
+        "first_trading_date": "2022-01-03",
+        "last_trading_date": "2022-12-30",
+        "byte_size": 12171,
+        "sha256": "9832ebe959c4d3e8bee4a611b660b6f9e5cb65932a3098d2e91bbb7651e5e225"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012023to31122023.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012023to31122023.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 246,
+        "first_trading_date": "2023-01-02",
+        "last_trading_date": "2023-12-29",
+        "byte_size": 12086,
+        "sha256": "521b05c46eac94134a0f33f2c9bb6af7ed28fec7f25774f54458a2d859a3566a"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012024to31122024.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012024to31122024.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 249,
+        "first_trading_date": "2024-01-01",
+        "last_trading_date": "2024-12-31",
+        "byte_size": 12223,
+        "sha256": "46fe0b4107d7ea705b472a881d7363e5341b26a206b20f76b8ba9784e42fe5da"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012025to31122025.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012025to31122025.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 249,
+        "first_trading_date": "2025-01-01",
+        "last_trading_date": "2025-12-31",
+        "byte_size": 12234,
+        "sha256": "b6c7cd608a703fc3d85341255a22ce49dafbf9aabf60b747d454acc6cabf736f"
+      },
+      {
+        "filename": "NIFTY_500_Historical_TR_01012026to24122026.csv",
+        "relative_path": "data/raw/nifty_indices/tri_2017_2026/NIFTY_500_Historical_TR_01012026to24122026.csv",
+        "source_url": "https://www.niftyindices.com/reports/historical-data",
+        "index_name": "NIFTY 500",
+        "headers": [
+          "IndexName",
+          "Date",
+          "Total Returns Index",
+          "Net Total Return Index"
+        ],
+        "row_count": 243,
+        "first_trading_date": "2026-01-01",
+        "last_trading_date": "2026-12-24",
+        "byte_size": 11929,
+        "sha256": "b3352d4effe124a704f245772210e0c7f84b366dc31a667bcd37862e297c7d4a"
+      }
+    ]
+  },
+  "nse_daily_ohlcv": {
+    "full_10_year_status": "NOT_YET_ACQUIRED",
+    "estimated_total_sessions_2017_2026": 2474,
+    "pilot_sessions_available": 20,
+    "pilot_date_range": "2026-11-27 to 2026-12-24",
+    "pilot_eq_rows": 56009,
+    "pilot_nse_zip_files_in_raw": 19,
+    "identity_evidence_zip_files_archived": 108,
+    "schema_transition_date": "2024-07-08",
+    "normalizer_module": "backend/app/shared/data/bhavcopy_normalizer.py",
+    "normalizer_supported_formats": [
+      "LEGACY_13COL",
+      "CM_UDIFF_34COL"
+    ]
+  },
+  "universe_evidence_archive_2017_2026": {
+    "status": "ARCHIVED_ALL_PENDING_REVIEW",
+    "pdf_files_count": 74,
+    "identity_zip_files_count": 108,
+    "total_events": 1125,
+    "pending_review_count": 1125,
+    "human_approved_count": 0,
+    "registry_accepted_count": 0,
+    "anchor_snapshot_status": "BLOCKED_NO_FREE_HISTORICAL_ARCHIVE"
+  },
+  "corporate_actions": {
+    "status": "NOT_YET_ACQUIRED_BULK_10_YEAR",
+    "carried_over_open_defect": "TATACOFFEE (INE493A01027) NSE/CML/60172 (2024-01-09) \u2014 MEDIUM / OPEN_DOCUMENTED"
+  },
+  "training_readiness_verdict": "BLOCKED",
+  "phase_11_6_verdict": "CONDITIONAL_PASS"
+}

@@ -1,0 +1,12 @@
+# Track A — Positional Intelligence (Phase 0 template; not active yet)
+track: positional
+universe: NIFTY_500
+data_frequency:
+  prices: daily
+  fundamentals: quarterly_point_in_time
+target:
+  type: relative_return
+  horizon_trading_days: 20
+factor_count_planned: 50
+execution_mode: research_only
+live_trading: false

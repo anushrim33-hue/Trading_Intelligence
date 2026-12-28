@@ -1,0 +1,23 @@
+# Local / Staging PostgreSQL service for Trading Intelligence System (research only)
+# Never commit real credentials — provide values via .env or environment variables.
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tis-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-trading_intelligence}
+      POSTGRES_USER: ${POSTGRES_USER:-tis_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - tis_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-tis_user} -d ${POSTGRES_DB:-trading_intelligence}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  tis_postgres_data:

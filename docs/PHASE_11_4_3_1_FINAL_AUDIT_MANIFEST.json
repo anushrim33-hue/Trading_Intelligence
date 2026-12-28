@@ -1,0 +1,52 @@
+{
+  "audit_id": "phase_11_4_3_1_2023_comprehensive_audit",
+  "audit_date": "2026-12-28",
+  "verdict": "PASS",
+  "critical_defects": 0,
+  "high_unresolved_defects": 0,
+  "medium_documented_items": 2,
+  "low_notes": 2,
+  "year_2023": {
+    "raw_pdfs_verified": 3,
+    "raw_bhavcopies_verified": 5,
+    "total_events": 77,
+    "additions": 38,
+    "removals": 39,
+    "verified_identity": 77,
+    "ambiguous_or_mismatched": 0,
+    "duplicate_event_ids": 0,
+    "review_status_counts": {
+      "PENDING_REVIEW": 77
+    },
+    "human_approved": 0,
+    "registry_accepted": 0,
+    "manifest_data_docs_identical": true
+  },
+  "cross_year_totals": {
+    "2023": 77,
+    "2024_reconciled": 124,
+    "2025": 96,
+    "2026": 116,
+    "combined_total": 413,
+    "combined_pending_review": 413,
+    "combined_human_approved": 0,
+    "combined_registry_accepted": 0,
+    "hash_mismatches": 0
+  },
+  "special_cases": {
+    "TATACOFFEE": "Index removal w.e.f. 2023-03-31 separated from corporate-action NCLT scheme effective 2024-01-01 (NSE/CML/60172 suspended trading 2024-01-15).",
+    "JIOFIN": "Ad-hoc exclusion w.e.f. 2023-09-07 (close 2023-09-06) verified in EQ bhavcopy; referenced July 17, 2023 inclusion PDF logged as DEF_11_4_3_1_01 (MEDIUM)."
+  },
+  "deliverables": [
+    "docs/PHASE_11_4_3_1_2023_COMPREHENSIVE_AUDIT.md",
+    "docs/PHASE_11_4_3_1_2023_SOURCE_TRACEABILITY.csv",
+    "docs/PHASE_11_4_3_1_2023_BHAVCOPY_SCHEMA_AUDIT.csv",
+    "docs/PHASE_11_4_3_1_2023_IDENTITY_RECONCILIATION.csv",
+    "docs/PHASE_11_4_3_1_2023_ANOMALY_REGISTER.csv",
+    "docs/PHASE_11_4_3_1_CROSS_YEAR_INTEGRITY_REPORT.md",
+    "docs/PHASE_11_4_3_1_SELF_REVIEW_REPORT.md",
+    "docs/PHASE_11_4_3_1_FINAL_AUDIT_MANIFEST.json",
+    "docs/PHASE_11_4_3_1_DEFECT_REGISTER.csv",
+    "docs/PHASE_11_4_3_1_TEST_RESULTS.md"
+  ]
+}

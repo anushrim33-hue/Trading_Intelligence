@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "trading_date": "2017-01-02",
+      "status": "ACQUIRED_AND_VERIFIED",
+      "path": "data\\raw\\nse\\daily_bhavcopy\\2017\\cm02JAN2017bhav.csv.zip",
+      "url": "https://nsearchives.nseindia.com/content/historical/EQUITIES/2017/JAN/cm02JAN2017bhav.csv.zip",
+      "sha256": "dfa61bf8767594c0070ea2489a1ead179d4a7288f3e37357399ff5f3bfb40f5d",
+      "byte_size": 61571,
+      "inner_filename": "cm02JAN2017bhav.csv",
+      "format": "LEGACY_13COL",
+      "clean_rows": 1692,
+      "quarantined_rows": 0,
+      "downloaded_at_utc": "2026-12-28T08:09:12Z"
+    }
+  ]
+}

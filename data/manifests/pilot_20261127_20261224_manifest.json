@@ -1,0 +1,40 @@
+{
+  "manifest_id": "phase_11_1_automated_download_test",
+  "registered_at_utc": "2026-12-28T04:56:45Z",
+  "existing_pilot_files_unmodified": [
+    "data/raw/NSE.zip",
+    "data/raw/Nifty 500 TRI.csv"
+  ],
+  "newly_downloaded_files": [
+    {
+      "dataset": "nse_daily_equity_bhavcopy",
+      "path": "data/raw/nse/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+      "archive_member": "BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv",
+      "source_page": "https://www.nseindia.com/all-reports",
+      "source_redirect": "https://www.nseindia.in/all-reports#cr_equity_archives",
+      "size_bytes": 209250,
+      "sha256": "bcccf336c474fc1ba098a210dc13eba11a2d20f2b5cbc99ec1720ca4dddf7124",
+      "trading_date": "2026-11-27",
+      "total_rows": 3756,
+      "eq_series_rows": 2783,
+      "missing_required_values": 0,
+      "duplicate_keys": 0,
+      "invalid_ohlc": 0,
+      "non_positive_prices": 0,
+      "negative_or_zero_volumes": 0
+    },
+    {
+      "dataset": "nifty_500_tri_20_sessions",
+      "path": "data/raw/nifty_indices/NIFTY_500_Historical_TR_27112026to24122026.csv",
+      "source_page": "https://www.niftyindices.com/reports/historical-data",
+      "size_bytes": 1040,
+      "sha256": "6ae21fd90a2c2eb459907504c19d4a26c00d4c76c90d1ba9238ecb1dc92bfade",
+      "date_range_start": "2026-11-27",
+      "date_range_end": "2026-12-24",
+      "row_count": 20,
+      "missing_values": 0,
+      "duplicate_dates": 0,
+      "cross_check_2026_12_24_matches_pilot": true
+    }
+  ]
+}

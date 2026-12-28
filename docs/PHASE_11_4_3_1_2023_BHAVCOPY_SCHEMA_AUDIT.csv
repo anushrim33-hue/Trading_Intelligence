@@ -1,0 +1,6 @@
+trading_date,filename,sha256,schema_format,raw_header_count,named_column_count,trailing_empty_headers,total_rows,eq_rows,be_rows,bz_rows,date_values,null_blank_count,duplicate_isin_series_keys,eq_be_multi_isin_per_symbol,eq_be_multi_symbol_per_isin,bad_ohlc_rows,non_positive_price_rows,negative_volume_rows,negative_turnover_rows,whitespace_issues
+2023-03-29,cm29MAR2023bhav.csv.zip,69af4bdac3c3fcaedc9387969b60ff2bcc9a2a80d64e8a604ea4bcac92471cae,LEGACY,14,13,1,2387,1930,67,28,29-MAR-2023,0,0,0,0,0,0,0,0,0
+2023-03-31,cm31MAR2023bhav.csv.zip,adfaa4e4804d205e786f71fb6871f85d8031053778b639722418d08209b125d9,LEGACY,14,13,1,2403,1930,68,28,31-MAR-2023,0,0,0,0,0,0,0,0,0
+2023-09-06,cm06SEP2023bhav.csv.zip,a8eaa90504b1a054dd386d968fc922bda3ec2ff187f679de1b87f79c66b952bd,LEGACY,14,13,1,2526,1689,367,23,06-SEP-2023,0,0,0,0,0,0,0,0,0
+2023-09-28,cm28SEP2023bhav.csv.zip,840b6dbf348faa156fa2f84b326126cf008a7826ea2416803fa610e258effd31,LEGACY,14,13,1,2517,1731,334,17,28-SEP-2023,0,0,0,0,0,0,0,0,0
+2023-09-29,cm29SEP2023bhav.csv.zip,93a73164dd27a671b30e1080b36d05982a78193497c92a4cf867f14ed14fad81,LEGACY,14,13,1,2515,1731,335,17,29-SEP-2023,0,0,0,0,0,0,0,0,0

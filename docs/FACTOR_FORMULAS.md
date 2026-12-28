@@ -1,0 +1,54 @@
+# Factor Formulas (`formula_approval = proposed_pending_review`)
+
+Exact factor identities and weights are **approved** (`docs/FACTOR_WEIGHT_REGISTRY.md`). Mathematical formulas below remain `proposed_pending_review` until formula-level sign-off.
+
+- `F01` Beta / Downside Beta (gate): `cov(r_i, r_m) / var(r_m)` and downside beta conditioned on `r_m < 0`
+- `F02` Size (`0.5%`): `-log(market_cap)`
+- `F03` Value (`3.0%`): `book_value_per_share / close` *(composite pending review)*
+- `F04` Earnings / Cash-flow Yield (`2.0%`): `ttm_eps / close` and `ttm_fcf / market_cap`
+- `F05` Investment / Asset Growth (`1.5%`): `(total_assets_t / total_assets_t_minus_1y) - 1`
+- `F06` Net Payout / Equity Issuance (`1.0%`): `(dividends + buybacks - issuance) / market_cap`
+- `F07` Expected Growth (`1.0%`): expected growth proxy *(pending review)*
+- `F08` Gross Profitability (`3.0%`): `ttm_gross_profit / total_assets`
+- `F09` Operating Profitability / Quarterly ROE (`2.5%`): `ttm_operating_income / equity` or quarterly ROE
+- `F10` Asset Turnover / Gross Margin Change (`1.5%`): `delta(revenue / total_assets)` and `delta(gross_margin)`
+- `F11` Sloan Accruals / Earnings Quality (`2.5%`): `(ttm_net_income - ttm_cfo) / total_assets`
+- `F12` Piotroski F-Score (`2.5%`): sum of 9 binary profitability, leverage, and efficiency signals
+- `F13` Balance-sheet Safety / Leverage (`2.0%`): `total_debt / total_equity`
+- `F14` Earnings / ROE Stability (`1.0%`): `std(quarterly_roe, 8Q–12Q)`
+- `F15` Distress Risk (`1.0%`): distress probability / Z-score proxy *(pending review)*
+- `F16` Risk-managed Cross-sectional Momentum (`7.0%`): `(close[t-21] / close[t-252] - 1) / realized_vol`
+- `F17` Volatility-scaled Momentum (`2.0%`): `intermediate_return / realized_vol_60d`
+- `F18` Residual Momentum (`5.0%`): cumulative factor-model residual return *(pending model review)*
+- `F19` Industry Momentum (`3.0%`): sector/industry aggregate 6m–12m return
+- `F20` 52-week-high Ratio (`2.0%`): `close[t] / max(high[t-251..t])`
+- `F21` Multi-horizon Trend (`5.0%`): weighted composite of `close / SMA(50,100,200) - 1`
+- `F22` Short-term Reversal (`3.0%`): `(close[t] / close[t-21]) - 1` *(lower is better)*
+- `F23` Momentum Gap / Market-state Conditioning (`3.0%`): momentum conditioned on benchmark/VIX regime
+- `F24` Betting Against Beta (`4.0%`): `market_beta (126d)` *(lower is better)*
+- `F25` Idiosyncratic Volatility (`2.0%`): `std(OLS residual vs benchmark) * sqrt(252)`
+- `F26` MAX / Maximum Daily Return (`1.0%`): `max(daily_return, 21d)`
+- `F27` Downside Semivolatility / Skewness (`2.0%`): downside semivolatility / skewness *(pending review)*
+- `F28` Kurtosis / Tail Risk (`2.0%`): excess kurtosis of daily returns
+- `F29` Amihud Illiquidity (execution gate, `0.0%`): `mean(|r_t| / dollar_volume_t) * 1e6`
+- `F30` Strategy Capacity / Turnover (execution gate, `0.0%`): ADV capacity & turnover limit
+- `F31` Order-flow Imbalance (`3.0%`, specialist): `(buy_vol - sell_vol) / (buy_vol + sell_vol)`
+- `F32` Market Impact / Kyle's Lambda (execution gate, `0.0%`, specialist): `cov(delta_p, signed_order_flow) / var(signed_order_flow)`
+- `F33` Short Interest / Days-to-cover (`1.5%`, specialist): `short_interest_shares / float_shares`
+- `F34` Securities-lending Fee Premium (`1.5%`, specialist): `annualized_borrow_fee_bps`
+- `F35` Matched Call/Put IV Spread (`1.0%`, specialist): `matched_call_iv - matched_put_iv` — *The matched call/put IV spread is not a put-call parity deviation.*
+- `F36` Volatility Smirk / Options OI Shift (`1.0%`, specialist): `otm_put_iv - atm_call_iv` and `delta(put_oi / call_oi)`
+- `F37` PIN (`1.0%`, specialist): `(alpha * mu) / (alpha * mu + eps_b + eps_s)`
+- `F38` PEAD (`4.0%`): standardized unexpected earnings / post-earnings drift
+- `F39` Opportunistic vs Routine Insider Trades (`3.0%`, specialist): `net_opportunistic_insider_buy_value / market_cap`
+- `F40` Earnings-call Tone / Q&A Divergence / Guidance (`3.0%`, specialist): NLP sentiment score in `[-1, 1]`
+- `F41` VIX Level / Term Structure (`3.0%`): `india_vix_close` and front/back term slope
+- `F42` Credit Spreads / Excess Bond Premium (`2.0%`, specialist): `corporate_yield - sovereign_yield`
+- `F43` Rate Uncertainty / USD Index (`2.0%`): rate volatility & DXY / USD-INR regime
+- `F44` Cross-sectional Dispersion (`4.0%`): cross-sectional std of universe returns
+- `F45` Correlation Shocks / Macro Dominance (`4.0%`): average pairwise correlation / PC1 variance share
+- `F46` Marginal Contribution to Risk (portfolio control, `0.0%`): MCR limit check
+- `F47` CVaR / Expected Shortfall / Drawdown (portfolio control, `0.0%`): tail risk control
+- `F48` Point-in-time / Survivorship Integrity (data gate, `0.0%`): `available_at <= as_of` & historical universe verification
+- `F49` Factor Crowding / Decay / Break-even Costs (deployment gate, `0.0%`): crowding/decay/cost monitoring
+- `F50` DSR / PBO / Minimum Backtest Length (validation gate, `0.0%`): statistical backtest validation
